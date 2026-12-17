@@ -1,6 +1,6 @@
 # Migraine-agent evaluation artifact
 
-Evaluation code and recorded outputs for the BIBE 2026 paper:
+Evaluation code and recorded outputs for the IEEE ICHI 2027 paper (accepted):
 
 > **Localizing a Safety-Related Regression Across Configurations of a
 > Migraine-Care LLM Application**

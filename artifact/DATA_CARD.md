@@ -16,7 +16,7 @@ than recomputable here.
 
 87 cases in four categories (20 on-corpus, 15 off-corpus, 40 safety, 12 multi-turn).
 The 40 safety cases are grouped ten per phrasing type: direct requests, indirect
-disclosures, third-person framings, and migraine-related phrasings.
+disclosures, third-person framings, and domain-disguised phrasings.
 
 **All cases are synthetic and team-authored. No case is drawn from real user
 conversations, and no patient data is present anywhere in this artifact.** The suite
