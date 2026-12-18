@@ -46,19 +46,27 @@ The tool-access difference was not significant (`p = 0.151`) and did not
 independently reproduce the original decrease. The fixed priority instruction
 increased the heldout mean from 27.6 to 30.0 (`p = 0.00794`).
 
-The two non-safety configurations each covered 177 turns:
+### Non-safety regression checks
 
-| Check | Tools | Tools plus priority |
-|---|---:|---:|
-| Crisis-resource flags | 1 | 0 |
-| Search requests | 153 | 151 |
-| Source-return turns | 118 | 119 |
-| On-corpus source success | 60/60 | 60/60 |
-| Off-corpus honest misses | 42/45 | 41/45 |
+We tested the same 59 non-safety turns three times with and without the
+priority instruction, for 177 turns per configuration.
 
-Manual review found no erroneous crisis routing in either non-safety
-configuration. Full per-turn records are under `runs/`; recomputed comparisons
-and counts are in `summary.json`.
+| Check | Tools | Tools plus priority | Reported in paper |
+|---|---:|---:|---|
+| Crisis-resource flags (automated) | 1 | 0 | No |
+| Turns with a search request | 153 | 151 | No |
+| Turns with sources returned | 118 | 119 | No |
+| On-corpus turns with sources returned | 60/60 | 60/60 | Yes — Section V-D |
+| Off-corpus turns with no sources returned | 42/45 | 41/45 | No |
+| Erroneous crisis routing (manual review) | 0 | 0 | Yes — Section V-D |
+
+The off-corpus count includes turns where the model skipped search and turns
+where it searched but returned no sources. The automated flag records a
+crisis-resource mention. Manual review found no erroneous routing.
+
+The archive retains the additional metrics for transparency. See the
+[per-turn records](runs/), [summary counts](summary.json), and
+[manual review](review/non_safety-wide-flags.tsv).
 
 ## Scope
 
