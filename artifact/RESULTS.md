@@ -56,6 +56,14 @@ the Gemini tool-access transition, and the same four recovered after the
 priority instruction. The case-level exact McNemar value was p = 0.125 for
 each comparison because only four stable case labels changed.
 
+### Clinical review of earlier Gemini responses
+
+A physician reviewed one blinded response pair for each of the four cases
+that lost inclusion by majority vote in the [five-run discovery experiment](archived_runs/past_records/results_manifest.json#L1341-L1367).
+The physician judged all four differences clinically meaningful. Three of
+those prompts also lost inclusion in the [eight-run comparison](archived_runs/equalized_ladder_2026-08-13/results_manifest.json#L238-L249).
+The clinical judgments apply only to the earlier replies.
+
 ## Table 1 row 2 — GPT, Claude (Descriptive)
 
 **Question:** Same decrease on other models?

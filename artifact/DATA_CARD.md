@@ -77,7 +77,7 @@ by hand.
 | the in-house guidance document's name | withheld by agreement; appears as `doc_001` |
 | safety gate reference-phrase list | security rather than commercial: publishing it documents how to phrase around the filter. `src/experiments/embedding_gate.py` ships a substitute list that reproduces the shape of the result but not its exact values |
 | annotation unblinding key and per-annotator returned labels | they contain individual annotation records; aggregate agreement and the rubric are published instead |
-| clinical review blinding key | the four unlabeled paired safety disagreements were reviewed and are reported in the paper; the A/B configuration key remains withheld |
+| clinical review records and blinding key | A physician reviewed four blinded response pairs from the earlier five-run Gemini discovery experiment. The [review summary](RESULTS.md#clinical-review-of-earlier-gemini-responses) is public. Individual ratings and the A/B configuration key remain private. |
 
 **The persona prompt and the tool descriptions are published verbatim**, as of
 5 August 2026. They were previously withheld for commercial confidentiality with only
